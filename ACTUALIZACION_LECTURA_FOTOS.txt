@@ -1,0 +1,24 @@
+GEOSOIL - ACTUALIZACION PARA FOTOGRAFIAS DE EJERCICIOS
+
+Esta version incorpora un modo de lectura rapida para fotografias que contienen:
+- Porcentaje que pasa el tamiz N. 200
+- Porcentaje que pasa el tamiz N. 4
+- Limite liquido (LL)
+- Indice de plasticidad (IP) o condicion NP
+
+USO:
+1. Abra Clasificacion.
+2. Seleccione Imagen PNG/JPEG.
+3. Elija "Ejercicio rapido: P200, P4, LL e IP/NP".
+4. Suba la fotografia y pulse "Analizar fotografia".
+5. Revise y corrija la tabla detectada.
+6. Pulse "Clasificar los ejercicios".
+
+El programa puede detectar varios ejercicios en una sola fotografia. Si IP es mayor que LL,
+P4 es menor que P200 o falta un valor, se mostrara una advertencia en lugar de generar una
+clasificacion incorrecta.
+
+IMPORTANTE PARA STREAMLIT CLOUD:
+- requirements.txt contiene pytesseract.
+- packages.txt instala tesseract-ocr y el idioma espanol.
+- Suba ambos archivos a la raiz del repositorio de GitHub.

@@ -1,0 +1,18 @@
+ACTUALIZACIÓN: REPORTE CONSOLIDADO DE EJERCICIOS
+
+Cambios principales:
+1. Cuando una fotografía contiene varios ejercicios, GEOSOIL conserva todos los resultados.
+2. La página Informe permite elegir "Informe consolidado de todos los ejercicios".
+3. El PDF incluye:
+   - tabla resumen general;
+   - datos P200, P4, LL e IP/NP;
+   - grava, arena y finos;
+   - línea A;
+   - clasificación SUCS;
+   - clasificación AASHTO e IG;
+   - respuesta entre alternativas;
+   - estado de validación;
+   - ficha individual de cada ejercicio.
+4. El reporte individual continúa disponible para una sola muestra.
+
+Después de subir los archivos actualizados a GitHub, Streamlit volverá a desplegar la aplicación.

@@ -1,0 +1,16 @@
+GEOSOIL reconoce formatos .xls y .xlsx aunque las celdas no estén siempre en la misma posición.
+
+Busca automáticamente:
+- Proyecto, muestra, calicata, progresiva, profundidad, ubicación y fecha.
+- L.L. / LL / Límite líquido.
+- L.P. / LP / Límite plástico.
+- I.P. / IP / Índice de plasticidad.
+- Tabla con tamiz o malla, abertura en mm y porcentaje que pasa.
+
+Antes de calcular, la aplicación muestra los datos detectados en una tabla editable. Así el usuario puede corregir cualquier valor antes de confirmar la clasificación.
+
+Para mejores resultados:
+1. Incluya una columna con la abertura del tamiz en milímetros.
+2. Incluya una columna con el porcentaje que pasa entre 0 y 100.
+3. Use etiquetas reconocibles como N°4, N°10, N°40 y N°200.
+4. No mezcle en la misma columna porcentajes retenidos y porcentajes pasantes.

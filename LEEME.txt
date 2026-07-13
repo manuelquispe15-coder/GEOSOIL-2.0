@@ -1,0 +1,26 @@
+GEOSOIL - INSTRUCCIONES RAPIDAS
+
+OPCION RECOMENDADA
+1. Instala Python 3.12 de 64 bits.
+2. Descomprime toda la carpeta.
+3. Haz doble clic en INSTALAR_Y_EJECUTAR.bat.
+
+DESDE VISUAL STUDIO CODE
+1. Abre la carpeta GEOSOIL (no solo App.py).
+2. Terminal > Nueva terminal.
+3. Ejecuta:
+
+   py -3.12 -m pip install -r requirements.txt
+   py -3.12 -m streamlit run App.py
+
+Si no tienes Python 3.12 registrado como py -3.12:
+
+   python -m pip install -r requirements.txt
+   python -m streamlit run App.py
+
+IMPORTANTE
+- No ejecutes App.py con el boton triangular de VS Code.
+- Para archivos .xls se necesita xlrd, incluido en requirements.txt.
+- El OCR de fotos requiere instalar Tesseract en Windows. Aunque no esté instalado,
+  la foto se puede usar completando manualmente LL, LP, IP y la tabla granulometrica.
+- Después de cargar datos, pulsa primero Guardar/Leer y luego Confirmar valores y calcular.
